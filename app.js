@@ -7,7 +7,7 @@ const sidebar = document.querySelector('.sidebar');
 
 // بعداً آدرس سرور امن خودت را اینجا تنظیم می‌کنیم.
 // کلید API را هرگز در این فایل یا در سایت عمومی قرار نده.
-const API_URL = '';
+const API_URL = 'https://ali-ai-brain.1alif02191190.workers.dev';
 
 function addMessage(text, who) {
   const row = document.createElement('div');
