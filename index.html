@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>ALI AI | دستیار هوشمند</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">AI</div>
+        <div><strong>ALI AI</strong><small>PERSONAL ASSISTANT</small></div>
+      </div>
+      <button class="new-chat" id="newChat">＋ گفت‌وگوی جدید</button>
+      <div class="side-label">درباره پروژه</div>
+      <p class="side-note">دستیار هوشمند اختصاصی با ظاهر قرمز و مشکی.</p>
+      <div class="side-bottom">نسخه ۱٫۰ · رابط اولیه</div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="باز کردن منو">☰</button>
+        <div class="mobile-brand"><span class="mini-mark">AI</span> ALI AI</div>
+        <span class="status"><i></i> رابط آماده است</span>
+      </header>
+
+      <section class="chat-area" id="chatArea">
+        <div class="welcome" id="welcome">
+          <div class="hero-icon">✦</div>
+          <p class="eyebrow">YOUR PERSONAL AI</p>
+          <h1>سلام! من <span>ALI AI</span> هستم.</h1>
+          <p class="welcome-copy">هر سؤالی داری بنویس تا گفت‌وگو را شروع کنیم.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="خودت را معرفی کن">✧ خودت را معرفی کن</button>
+            <button class="suggestion" data-prompt="برای من یک ایده برنامه‌نویسی پیشنهاد بده">⌘ ایده برنامه‌نویسی</button>
+            <button class="suggestion" data-prompt="هوش مصنوعی چطور کار می‌کند؟">◈ هوش مصنوعی چطور کار می‌کند؟</button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+
+      <footer class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="پیامت را برای ALI AI بنویس..." aria-label="پیام شما"></textarea>
+          <button class="send-button" id="sendButton" type="submit" aria-label="ارسال پیام">➤</button>
+        </form>
+        <p class="disclaimer" id="connectionNote">نسخه نمایشی رابط کاربری · برای پاسخ هوشمند واقعی باید سرویس AI امن متصل شود.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
